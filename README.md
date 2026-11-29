@@ -6,7 +6,7 @@ Markov chain
 **Student:** Aayu Sharma
 **Registration ID:** GF202456874
 **Programme:** B.Tech, Shoolini University
-**Course:** Statistics for Data Science (Practical Examination)
+**Course:** Statistical foundation of Data Science (Practical Examination)
 
 ## Overview
 This repository contains my submission for the Statistics for Data Science practical examination. The question assigned to me is **K2 (Markov Chains)**. The work is done in Python 3 using numpy, pandas and matplotlib.
